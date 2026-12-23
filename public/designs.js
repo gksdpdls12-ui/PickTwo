@@ -1,0 +1,1 @@
+globalThis.PickTwoPoll = {"id":"","items":[]};

@@ -1,0 +1,11 @@
+{
+  "name": "picktwo-design-vote",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "dev": "node build.mjs && node scripts/dev.mjs",
+    "build": "node build.mjs"
+  }
+}

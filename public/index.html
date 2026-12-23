@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fafbff">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>PickTwo · 디자인 시안 월드컵</title>
+  <link rel="icon" href="mark.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="header"></header>
+  <main id="root" tabindex="-1" aria-live="polite"><p class="loading">투표를 준비하고 있어요…</p></main>
+  <dialog id="pop" aria-labelledby="popTitle"></dialog>
+  <dialog id="light" aria-label="시안 확대 보기">
+    <div class="lightTop">
+      <div><b id="lightName"></b><span id="lightCount"></span></div>
+      <button class="iconBtn" id="lightClose" aria-label="확대 닫기"></button>
+    </div>
+    <div id="stage"><div id="lightLoading"></div><img id="fullImage" draggable="false" alt=""></div>
+    <div class="lightBottom">
+      <div class="zoomtools">
+        <button id="less" aria-label="축소"></button>
+        <button id="percent" aria-label="처음 크기로">100%</button>
+        <button id="more" aria-label="확대"></button>
+        <i></i>
+        <button id="fit" aria-label="화면에 맞추기" title="화면에 맞추기"></button>
+      </div>
+      <div id="browse"><button id="prev">이전 시안</button><span></span><button id="next">다음 시안</button></div>
+    </div>
+  </dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <noscript>투표에 참여하려면 브라우저에서 자바스크립트를 사용해 주세요.</noscript>
+  <script src="engine.js"></script>
+  <script src="designs.js"></script>
+  <script src="examples.js"></script>
+  <script src="ui.js"></script>
+  <script src="viewer.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
